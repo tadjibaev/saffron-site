@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaffronTech — Indoor Saffron Factory | Uzbekistan</title>
+    <meta name="description" content="Revolutionary indoor vertical saffron cultivation technology. 6x harvest cycles, robotic harvesting, premium quality. Made in Uzbekistan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="saffron-loader">
+                <div class="stigma stigma-1"></div>
+                <div class="stigma stigma-2"></div>
+                <div class="stigma stigma-3"></div>
+            </div>
+            <p>SaffronTech</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 2C16 2 12 8 12 14C12 18 14 22 16 26C18 22 20 18 20 14C20 8 16 2 16 2Z" fill="currentColor" opacity="0.9"/>
+                        <path d="M8 6C8 6 6 12 8 18C9.5 22 12 24 16 26C12 22 10 18 9.5 14C8.5 10 8 6 8 6Z" fill="currentColor" opacity="0.6"/>
+                        <path d="M24 6C24 6 26 12 24 18C22.5 22 20 24 16 26C20 22 22 18 22.5 14C23.5 10 24 6 24 6Z" fill="currentColor" opacity="0.6"/>
+                    </svg>
+                </span>
+                <span class="logo-text">SaffronTech</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link">О проекте</a>
+                <a href="#technology" class="nav-link">Технология</a>
+                <a href="#process" class="nav-link">Процесс</a>
+                <a href="#products" class="nav-link">Продукция</a>
+                <a href="#economics" class="nav-link">Экономика</a>
+                <a href="#advantages" class="nav-link">Преимущества</a>
+                <a href="#contact" class="nav-link nav-link-cta">Связаться</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="floating-particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                AgTech Innovation — Uzbekistan
+            </div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="100">
+                <span class="title-line">Фабрика</span>
+                <span class="title-line title-accent">Шафрана</span>
+                <span class="title-line title-small">нового поколения</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                Вертикальное indoor-выращивание с роботизированным сбором.
+                <strong>6 урожаев в год</strong> вместо одного. Премиальное качество ISO 3632.
+            </p>
+            <div class="hero-stats" data-animate="fade-up" data-delay="300">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="6">0</span><span class="stat-suffix">x</span>
+                    <span class="stat-label">урожаев в год</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="85">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">снижение ручного труда</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-prefix">$</span><span class="stat-number" data-count="6000">0</span>
+                    <span class="stat-label">за кг продукта</span>
+                </div>
+            </div>
+            <div class="hero-actions" data-animate="fade-up" data-delay="400">
+                <a href="#technology" class="btn btn-primary">
+                    Узнать технологию
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a href="#economics" class="btn btn-outline">Инвестиции</a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About / Problem-Solution -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Проблема и решение</span>
+                <h2 class="section-title">Почему шафран — <em>сейчас</em></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-problem" data-animate="fade-right">
+                    <div class="about-card about-card-dark">
+                        <h3>Проблема рынка</h3>
+                        <ul class="problem-list">
+                            <li>
+                                <span class="problem-icon">!</span>
+                                <div>
+                                    <strong>90% мирового шафрана</strong> — из Ирана. Санкции создали дефицит для ЕС и США.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="problem-icon">!</span>
+                                <div>
+                                    <strong>1 урожай в год</strong> — традиционное выращивание зависит от сезона и погоды.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="problem-icon">!</span>
+                                <div>
+                                    <strong>150,000 цветков</strong> на 1 кг — экстремальная трудоёмкость ручного сбора.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="problem-icon">!</span>
+                                <div>
+                                    <strong>70% фальсификат</strong> — рынок нуждается в прозрачных, сертифицированных поставщиках.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="about-solution" data-animate="fade-left">
+                    <div class="about-card about-card-gold">
+                        <h3>Наше решение</h3>
+                        <ul class="solution-list">
+                            <li>
+                                <span class="solution-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <div>
+                                    <strong>Indoor вертикальная ферма</strong> — климатические камеры сжимают цикл до 8 недель.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="solution-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <div>
+                                    <strong>Роботизированный сбор</strong> — Computer Vision + Delta-робот: 3,600 цветков/час.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="solution-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <div>
+                                    <strong>Криосепарация</strong> — автоматическое отделение рылец без повреждения.
+                                </div>
+                            </li>
+                            <li>
+                                <span class="solution-icon">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17L4 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                                </span>
+                                <div>
+                                    <strong>Non-Iranian origin</strong> — премиальная цена для ЕС, США, Японии.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology" id="technology">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Технология</span>
+                <h2 class="section-title">Четыре климатические зоны</h2>
+                <p class="section-desc">Полный годовой цикл Crocus sativus сжат в 8-10 недель благодаря прецизионному контролю среды</p>
+            </div>
+
+            <div class="zones-timeline" data-animate="fade-up">
+                <div class="zone-card zone-a">
+                    <div class="zone-header">
+                        <span class="zone-number">A</span>
+                        <div class="zone-temp">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2V14M10 14C8.34 14 7 15.34 7 17C7 18.66 8.34 20 10 20C11.66 20 13 18.66 13 17C13 15.34 11.66 14 10 14Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            35&#176;C
+                        </div>
+                    </div>
+                    <h3>Покой</h3>
+                    <p class="zone-season">Имитация лета</p>
+                    <ul class="zone-params">
+                        <li>33-37&#176;C, сухо</li>
+                        <li>Полная темнота</li>
+                        <li>Без полива</li>
+                        <li>4-5 недель</li>
+                    </ul>
+                    <div class="zone-bar" style="--zone-color: #E85D3A; --zone-width: 45%"></div>
+                </div>
+
+                <div class="zone-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+
+                <div class="zone-card zone-b">
+                    <div class="zone-header">
+                        <span class="zone-number">B</span>
+                        <div class="zone-temp">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2V14M10 14C8.34 14 7 15.34 7 17C7 18.66 8.34 20 10 20C11.66 20 13 18.66 13 17C13 15.34 11.66 14 10 14Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            15&#176;C
+                        </div>
+                    </div>
+                    <h3>Охлаждение</h3>
+                    <p class="zone-season">Имитация осени</p>
+                    <ul class="zone-params">
+                        <li>23&#176;C &rarr; 15&#176;C</li>
+                        <li>8 часов света</li>
+                        <li>Лёгкий полив</li>
+                        <li>2 недели</li>
+                    </ul>
+                    <div class="zone-bar" style="--zone-color: #E8A838; --zone-width: 20%"></div>
+                </div>
+
+                <div class="zone-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+
+                <div class="zone-card zone-c active">
+                    <div class="zone-header">
+                        <span class="zone-number">C</span>
+                        <div class="zone-temp">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2V14M10 14C8.34 14 7 15.34 7 17C7 18.66 8.34 20 10 20C11.66 20 13 18.66 13 17C13 15.34 11.66 14 10 14Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            12&#176;C
+                        </div>
+                    </div>
+                    <h3>Цветение</h3>
+                    <p class="zone-season">Ключевая зона</p>
+                    <ul class="zone-params">
+                        <li>12-17&#176;C день/ночь</li>
+                        <li>16 часов LED спектр</li>
+                        <li>CO&#8322; 600-800 ppm</li>
+                        <li>2-3 недели</li>
+                    </ul>
+                    <div class="zone-bar" style="--zone-color: #8B5CF6; --zone-width: 25%"></div>
+                </div>
+
+                <div class="zone-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                </div>
+
+                <div class="zone-card zone-d">
+                    <div class="zone-header">
+                        <span class="zone-number">D</span>
+                        <div class="zone-temp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2V4M12 20V22M4 12H2M22 12H20M5.6 5.6L4.2 4.2M18.4 18.4L19.8 19.8M5.6 18.4L4.2 19.8M18.4 5.6L19.8 4.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            Робот
+                        </div>
+                    </div>
+                    <h3>Сбор</h3>
+                    <p class="zone-season">Харвест-станция</p>
+                    <ul class="zone-params">
+                        <li>CV + Delta-робот</li>
+                        <li>3,600 цветков/час</li>
+                        <li>Криосепарация</li>
+                        <li>1-3 дня на партию</li>
+                    </ul>
+                    <div class="zone-bar" style="--zone-color: #10B981; --zone-width: 10%"></div>
+                </div>
+            </div>
+
+            <!-- Cycle diagram -->
+            <div class="cycle-info" data-animate="fade-up">
+                <div class="cycle-card">
+                    <div class="cycle-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 5C11.7 5 5 11.7 5 20C5 28.3 11.7 35 20 35C28.3 35 35 28.3 35 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M35 10V20H25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Непрерывный цикл</h4>
+                    <p>Лотки циркулируют между зонами на рельсовой системе. Каждую неделю новая партия входит в Зону A, а из Зоны D выходит урожай.</p>
+                </div>
+                <div class="cycle-card">
+                    <div class="cycle-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><rect x="5" y="8" width="30" height="24" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M5 16H35M13 8V4M27 8V4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    </div>
+                    <h4>5-6 урожаев в год</h4>
+                    <p>Вместо одного осеннего урожая система выдаёт продукт каждые 8-10 недель круглогодично, независимо от сезона.</p>
+                </div>
+                <div class="cycle-card">
+                    <div class="cycle-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M20 5L23.1 15.5H34.1L25.5 22.1L28.5 32.6L20 26L11.5 32.6L14.5 22.1L5.9 15.5H16.9L20 5Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h4>Стабильное качество</h4>
+                    <p>Контролируемая среда = предсказуемый уровень кроцина, пикрокроцина и сафранала в каждой партии. Grade I по ISO 3632.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process / How it Works -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Как это работает</span>
+                <h2 class="section-title">От луковицы до <em>красного золота</em></h2>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step" data-animate="fade-up" data-delay="0">
+                    <div class="step-visual">
+                        <div class="step-number">01</div>
+                        <div class="step-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><ellipse cx="24" cy="30" rx="10" ry="8" stroke="currentColor" stroke-width="2"/><path d="M24 22V10M20 14L24 10L28 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Посадка</h3>
+                        <p>Клубнелуковицы Crocus sativus высаживаются в стандартизированные лотки с кокосовым субстратом. 200 луковиц на лоток, RFID-метка для трекинга.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-animate="fade-up" data-delay="100">
+                    <div class="step-visual">
+                        <div class="step-number">02</div>
+                        <div class="step-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2"/><path d="M24 14V24L30 30" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Климатические зоны</h3>
+                        <p>Лотки последовательно проходят 4 зоны: покой (35&#176;C) &rarr; охлаждение (23&rarr;15&#176;C) &rarr; цветение (12&#176;C + LED спектр) &rarr; сбор. Полный цикл: 8-10 недель.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-animate="fade-up" data-delay="200">
+                    <div class="step-visual">
+                        <div class="step-number">03</div>
+                        <div class="step-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M14 34L24 14L34 34" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="24" cy="28" r="4" stroke="currentColor" stroke-width="2"/><path d="M20 34H28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Роботизированный сбор</h3>
+                        <p>Computer Vision (YOLOv8) определяет зрелые цветки. Delta-робот с мягким вакуумным захватом собирает 3,600 цветков/час с точностью &plusmn;1 мм.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-animate="fade-up" data-delay="300">
+                    <div class="step-visual">
+                        <div class="step-number">04</div>
+                        <div class="step-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M10 30L18 18L26 26L38 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M30 14H38V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Криосепарация</h3>
+                        <p>Шоковая заморозка (-40&#176;C) &rarr; вибростол &rarr; воздушная классификация &rarr; оптическая сортировка. Рыльца отделяются автоматически без повреждения.</p>
+                    </div>
+                </div>
+
+                <div class="process-step" data-animate="fade-up" data-delay="400">
+                    <div class="step-visual">
+                        <div class="step-number">05</div>
+                        <div class="step-icon-wrap">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M16 38V20L24 14L32 20V38" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 38H38" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><rect x="20" y="26" width="8" height="12" stroke="currentColor" stroke-width="2"/></svg>
+                        </div>
+                    </div>
+                    <div class="step-content">
+                        <h3>Сушка и грейдирование</h3>
+                        <p>Конвективная сушка при 42&#176;C до влажности &lt;8%. UV-Vis спектрофотометрия для грейдирования: Negin, Sargol, Pushal. Сертификация ISO 3632.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Продукция</span>
+                <h2 class="section-title">Линейка продуктов</h2>
+            </div>
+            <div class="products-grid">
+                <div class="product-card product-premium" data-animate="fade-up" data-delay="0">
+                    <div class="product-badge">Premium</div>
+                    <div class="product-visual">
+                        <div class="product-circle" style="--product-color: #DC2626">
+                            <span class="product-emoji-placeholder">I</span>
+                        </div>
+                    </div>
+                    <h3>Negin</h3>
+                    <p class="product-desc">Только кончики рылец, тёмно-красные. Высший грейд для элитной гастрономии и фармацевтики.</p>
+                    <div class="product-price">$8,000 - 12,000 <span>/кг</span></div>
+                    <ul class="product-specs">
+                        <li>Crocin &ge; 260</li>
+                        <li>Длина &ge; 20 мм</li>
+                        <li>ISO 3632 Grade I</li>
+                    </ul>
+                </div>
+
+                <div class="product-card" data-animate="fade-up" data-delay="100">
+                    <div class="product-visual">
+                        <div class="product-circle" style="--product-color: #E85D3A">
+                            <span class="product-emoji-placeholder">II</span>
+                        </div>
+                    </div>
+                    <h3>Sargol</h3>
+                    <p class="product-desc">Красные рыльца без жёлтых кончиков. Стандарт для премиального ресторанного и розничного рынка.</p>
+                    <div class="product-price">$5,000 - 8,000 <span>/кг</span></div>
+                    <ul class="product-specs">
+                        <li>Crocin &ge; 200</li>
+                        <li>Чистый красный цвет</li>
+                        <li>ISO 3632 Grade I-II</li>
+                    </ul>
+                </div>
+
+                <div class="product-card" data-animate="fade-up" data-delay="200">
+                    <div class="product-visual">
+                        <div class="product-circle" style="--product-color: #F59E0B">
+                            <span class="product-emoji-placeholder">III</span>
+                        </div>
+                    </div>
+                    <h3>Pushal</h3>
+                    <p class="product-desc">Рыльца с жёлтыми кончиками. Оптимальное соотношение цены и качества для пищевой промышленности.</p>
+                    <div class="product-price">$3,000 - 5,000 <span>/кг</span></div>
+                    <ul class="product-specs">
+                        <li>Crocin &ge; 170</li>
+                        <li>Экономичный грейд</li>
+                        <li>ISO 3632 Grade II</li>
+                    </ul>
+                </div>
+
+                <div class="product-card product-byproduct" data-animate="fade-up" data-delay="300">
+                    <div class="product-badge product-badge-secondary">By-Products</div>
+                    <div class="product-visual">
+                        <div class="product-circle" style="--product-color: #8B5CF6">
+                            <span class="product-emoji-placeholder">+</span>
+                        </div>
+                    </div>
+                    <h3>Побочные продукты</h3>
+                    <p class="product-desc">Дополнительная монетизация каждого цветка для максимизации маржинальности.</p>
+                    <ul class="byproduct-list">
+                        <li><strong>Лепестки сухие</strong> — чай, краситель, косметика — $20-50/кг</li>
+                        <li><strong>Шафрановая вода</strong> — гидролат для косметики — $30-80/л</li>
+                        <li><strong>Кроцин экстракт</strong> — фармацевтика, БАД — $500-2000/кг</li>
+                        <li><strong>Луковицы</strong> — продажа фермерам — $0.15-0.50/шт</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Economics -->
+    <section class="economics" id="economics">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Экономика проекта</span>
+                <h2 class="section-title">Цифры, которые <em>говорят</em></h2>
+            </div>
+
+            <div class="economics-comparison" data-animate="fade-up">
+                <div class="comparison-card comparison-old">
+                    <h3>Традиционное поле</h3>
+                    <div class="comparison-items">
+                        <div class="comparison-item">
+                            <span class="comparison-label">Урожаев в год</span>
+                            <span class="comparison-value">1</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Выход с 1 га</span>
+                            <span class="comparison-value">8-12 кг</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Рабочая сила</span>
+                            <span class="comparison-value">60 чел/га</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Зависимость от погоды</span>
+                            <span class="comparison-value">100%</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Качество</span>
+                            <span class="comparison-value">Variable</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="comparison-vs">VS</div>
+
+                <div class="comparison-card comparison-new">
+                    <div class="comparison-badge">SaffronTech</div>
+                    <h3>Indoor Factory</h3>
+                    <div class="comparison-items">
+                        <div class="comparison-item">
+                            <span class="comparison-label">Урожаев в год</span>
+                            <span class="comparison-value highlight">5-6</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Выход с 500 м&sup2;</span>
+                            <span class="comparison-value highlight">15-20 кг</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Рабочая сила</span>
+                            <span class="comparison-value highlight">2 чел</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Зависимость от погоды</span>
+                            <span class="comparison-value highlight">0%</span>
+                        </div>
+                        <div class="comparison-item">
+                            <span class="comparison-label">Качество</span>
+                            <span class="comparison-value highlight">ISO 3632 Grade I</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Financial projection -->
+            <div class="financial-table" data-animate="fade-up">
+                <h3>Финансовая проекция</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Год</th>
+                                <th>Урожай</th>
+                                <th>Выручка</th>
+                                <th>OPEX</th>
+                                <th>Чистая прибыль</th>
+                                <th>ROI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>1-2 кг</td>
+                                <td>$10,000</td>
+                                <td>$26,000</td>
+                                <td class="negative">-$16,000</td>
+                                <td>-</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>4-6 кг</td>
+                                <td>$30,000</td>
+                                <td>$26,000</td>
+                                <td class="positive">+$4,000</td>
+                                <td>3%</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>8-12 кг</td>
+                                <td>$60,000</td>
+                                <td>$28,000</td>
+                                <td class="positive">+$32,000</td>
+                                <td>24%</td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td>4</td>
+                                <td>15-20 кг</td>
+                                <td>$110,000</td>
+                                <td>$30,000</td>
+                                <td class="positive strong">+$80,000</td>
+                                <td class="strong">61%</td>
+                            </tr>
+                            <tr class="highlight-row">
+                                <td>5</td>
+                                <td>20-30 кг</td>
+                                <td>$170,000</td>
+                                <td>$35,000</td>
+                                <td class="positive strong">+$135,000</td>
+                                <td class="strong">103%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note">* Проекция для пилотного объекта 500 м&sup2;. При масштабировании до 2000 м&sup2; показатели растут кратно.</p>
+            </div>
+
+            <!-- Investment block -->
+            <div class="investment-cards" data-animate="fade-up">
+                <div class="invest-card">
+                    <div class="invest-amount">$131K</div>
+                    <div class="invest-label">Пилот (500 м&sup2;)</div>
+                    <ul>
+                        <li>200 стеллажей, 5 ярусов</li>
+                        <li>200,000 луковиц</li>
+                        <li>Полуавтомат + 1 робот</li>
+                        <li>Полная климатическая система</li>
+                        <li>Лаборатория контроля</li>
+                    </ul>
+                    <div class="invest-roi">Окупаемость: 3 года</div>
+                </div>
+                <div class="invest-card invest-card-featured">
+                    <div class="invest-badge">Recommended</div>
+                    <div class="invest-amount">$400K</div>
+                    <div class="invest-label">Масштаб (2000 м&sup2;)</div>
+                    <ul>
+                        <li>800 стеллажей, 5 ярусов</li>
+                        <li>800,000+ луковиц</li>
+                        <li>Полная роботизация</li>
+                        <li>Криосепарационная линия</li>
+                        <li>Экспортная сертификация</li>
+                    </ul>
+                    <div class="invest-roi">Окупаемость: 2 года</div>
+                </div>
+                <div class="invest-card">
+                    <div class="invest-amount">$1.2M</div>
+                    <div class="invest-label">Индустриальный (5000 м&sup2;)</div>
+                    <ul>
+                        <li>2000+ стеллажей</li>
+                        <li>2,000,000+ луковиц</li>
+                        <li>Мульти-роботная ячейка</li>
+                        <li>Полная автономия + AGV</li>
+                        <li>Питомник луковиц + R&D</li>
+                    </ul>
+                    <div class="invest-roi">Окупаемость: 2 года</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages / Why Uzbekistan -->
+    <section class="advantages" id="advantages">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Почему Узбекистан</span>
+                <h2 class="section-title">Стратегическое преимущество</h2>
+            </div>
+            <div class="advantages-grid">
+                <div class="advantage-item" data-animate="fade-up" data-delay="0">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="6" stroke="currentColor" stroke-width="2"/><path d="M16 4V8M16 24V28M4 16H8M24 16H28M7.5 7.5L10.3 10.3M21.7 21.7L24.5 24.5M7.5 24.5L10.3 21.7M21.7 10.3L24.5 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Климат</h3>
+                    <p>Жаркое лето = бесплатная Зона Покоя. Дешёвое охлаждение зимой для Зоны Цветения. Природа работает на нас.</p>
+                </div>
+                <div class="advantage-item" data-animate="fade-up" data-delay="100">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M4 28L16 4L28 28H4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M10 20H22M12 24H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Электроэнергия</h3>
+                    <p>$0.03/кВтч — одна из самых низких в мире. Вся климатическая система обходится в ~$390/мес.</p>
+                </div>
+                <div class="advantage-item" data-animate="fade-up" data-delay="200">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="12" r="6" stroke="currentColor" stroke-width="2"/><path d="M6 28C6 23.6 10.5 20 16 20C21.5 20 26 23.6 26 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </div>
+                    <h3>Кадры</h3>
+                    <p>Квалифицированные инженеры и техники. Низкая стоимость труда на старте с полуавтоматизацией.</p>
+                </div>
+                <div class="advantage-item" data-animate="fade-up" data-delay="300">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect x="4" y="4" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><path d="M4 12H28M12 4V28" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Господдержка</h3>
+                    <p>Свободные экономические зоны. Налоговые льготы для AgTech. Программы USAID, GIZ, UNDP в агросекторе.</p>
+                </div>
+                <div class="advantage-item" data-animate="fade-up" data-delay="400">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/><path d="M16 4C16 4 22 10 22 16C22 22 16 28 16 28C16 28 10 22 10 16C10 10 16 4 16 4Z" stroke="currentColor" stroke-width="2"/><path d="M4 16H28" stroke="currentColor" stroke-width="2"/></svg>
+                    </div>
+                    <h3>Геопозиция</h3>
+                    <p>Non-Iranian origin = премия 30-50%. Логистика в Россию, Китай, ОАЭ, ЕС. Шёлковый путь возрождается.</p>
+                </div>
+                <div class="advantage-item" data-animate="fade-up" data-delay="500">
+                    <div class="advantage-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><path d="M16 4L20 12L28 14L22 20L24 28L16 24L8 28L10 20L4 14L12 12L16 4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                    </div>
+                    <h3>Прецедент</h3>
+                    <p>Афганистан (Герат) доказал — климат региона подходит. Узбекистан добавляет стабильность и технологии.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Export Markets -->
+    <section class="markets">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Экспорт</span>
+                <h2 class="section-title">Целевые рынки</h2>
+            </div>
+            <div class="markets-grid" data-animate="fade-up">
+                <div class="market-card">
+                    <div class="market-flag">EU</div>
+                    <h4>Европейский союз</h4>
+                    <p>Испания, Италия, Германия. Премиальная гастрономия. IFS/BRC сертификация.</p>
+                    <span class="market-demand">Высокий спрос</span>
+                </div>
+                <div class="market-card">
+                    <div class="market-flag">UAE</div>
+                    <h4>ОАЭ / Саудовская Аравия</h4>
+                    <p>Традиционное потребление. Spice traders Дубая. Короткая логистика.</p>
+                    <span class="market-demand">Очень высокий спрос</span>
+                </div>
+                <div class="market-card">
+                    <div class="market-flag">US</div>
+                    <h4>США</h4>
+                    <p>Amazon specialty foods. Non-Iranian origin = беспрепятственный импорт.</p>
+                    <span class="market-demand">Растущий спрос</span>
+                </div>
+                <div class="market-card">
+                    <div class="market-flag">JP</div>
+                    <h4>Япония / Корея</h4>
+                    <p>Фармацевтический грейд. Кроцин как нутрицевтик. Высокая ценовая премия.</p>
+                    <span class="market-demand">Премиальный спрос</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="roadmap">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Roadmap</span>
+                <h2 class="section-title">План реализации</h2>
+            </div>
+            <div class="roadmap-timeline" data-animate="fade-up">
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-date">Месяц 1-4</span>
+                        <h4>Проектирование и строительство</h4>
+                        <p>Помещение, HVAC, LED, стеллажи, автоматика. Закупка луковиц из Ирана/Афганистана.</p>
+                    </div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-date">Месяц 5-8</span>
+                        <h4>Первый цикл</h4>
+                        <p>Посадка, калибровка климата, первый урожай. Параллельно: разработка робота-сборщика.</p>
+                    </div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-date">Месяц 9-12</span>
+                        <h4>Оптимизация</h4>
+                        <p>Запуск CV + робота. Тестирование криосепарации. Подача на ISO 3632. Sample-партии покупателям.</p>
+                    </div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-date">Год 2</span>
+                        <h4>Масштабирование</h4>
+                        <p>Расширение до полной мощности. Экспортные контракты. Начало продажи луковиц.</p>
+                    </div>
+                </div>
+                <div class="roadmap-item">
+                    <div class="roadmap-marker"></div>
+                    <div class="roadmap-content">
+                        <span class="roadmap-date">Год 3+</span>
+                        <h4>Turnkey-продукт</h4>
+                        <p>Продажа технологии как готового решения. Франшиза. Питомник луковиц. R&D лаборатория.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper" data-animate="fade-up">
+                <div class="contact-info">
+                    <span class="section-tag">Связаться</span>
+                    <h2 class="contact-title">Готовы обсудить инвестиции или партнёрство?</h2>
+                    <p class="contact-desc">Мы ищем инвесторов, технических партнёров и агрономов-консультантов для запуска пилотного проекта в Узбекистане.</p>
+                    <div class="contact-details">
+                        <div class="contact-detail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M3 8L10.9 13.3C11.6 13.8 12.4 13.8 13.1 13.3L21 8M5 19H19C20.1 19 21 18.1 21 17V7C21 5.9 20.1 5 19 5H5C3.9 5 3 5.9 3 7V17C3 18.1 3.9 19 5 19Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                            <span>invest@saffrontech.uz</span>
+                        </div>
+                        <div class="contact-detail">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" stroke="currentColor" stroke-width="1.5"/></svg>
+                            <span>Ташкент, Узбекистан</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Ваше имя</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Email</label>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" name="interest" required>
+                            <option value="" disabled selected>Я интересуюсь...</option>
+                            <option value="investment">Инвестиции в проект</option>
+                            <option value="partnership">Технологическое партнёрство</option>
+                            <option value="consulting">Агрономический консалтинг</option>
+                            <option value="purchase">Закупка шафрана</option>
+                            <option value="franchise">Франшиза / лицензия</option>
+                            <option value="other">Другое</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Сообщение</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Отправить
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">
+                        <span class="logo-icon">
+                            <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 2C16 2 12 8 12 14C12 18 14 22 16 26C18 22 20 18 20 14C20 8 16 2 16 2Z" fill="currentColor" opacity="0.9"/>
+                                <path d="M8 6C8 6 6 12 8 18C9.5 22 12 24 16 26C12 22 10 18 9.5 14C8.5 10 8 6 8 6Z" fill="currentColor" opacity="0.6"/>
+                                <path d="M24 6C24 6 26 12 24 18C22.5 22 20 24 16 26C20 22 22 18 22.5 14C23.5 10 24 6 24 6Z" fill="currentColor" opacity="0.6"/>
+                            </svg>
+                        </span>
+                        <span class="logo-text">SaffronTech</span>
+                    </a>
+                    <p>Революционная технология indoor-выращивания шафрана. Сделано в Узбекистане для мирового рынка.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Навигация</h4>
+                    <a href="#about">О проекте</a>
+                    <a href="#technology">Технология</a>
+                    <a href="#products">Продукция</a>
+                    <a href="#economics">Экономика</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Контакты</h4>
+                    <a href="mailto:invest@saffrontech.uz">invest@saffrontech.uz</a>
+                    <a href="#">Telegram</a>
+                    <a href="#">LinkedIn</a>
+                    <span>Ташкент, Узбекистан</span>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SaffronTech. Все права защищены.</p>
+                <p>Indoor Saffron Factory Technology</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
